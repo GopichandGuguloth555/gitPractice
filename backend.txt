@@ -1,0 +1,10 @@
+RestApi
+Authentication
+Authorization
+Caching
+Rate Limiting
+Load Balancer
+Message Queue
+Database Indexing
+Idemotency
+logging & Monitoring
