@@ -1,9 +1,9 @@
-git init
-git clone
-git status
-git add
-git commit
-git push
-git pull
-git fecth
+git init   => to initialize a new Git repository
+git clone  => for cloning the repository
+git status => showing which files are tracked, untracked, or ready to be committed.
+git add    => git add prepares your files to be committed
+git commit => makes them ready to push 
+git push   => Pushing your new commits 
+git pull   => updates an existing local repository with latest changes from the remote server.
+git fecth  => 
 
