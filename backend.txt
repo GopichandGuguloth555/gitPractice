@@ -1,10 +1,22 @@
-RestApi
-Authentication
-Authorization
-Caching
-Rate Limiting
-Load Balancer
-Message Queue
-Database Indexing
-Idemotency
-logging & Monitoring
+1.	API Design, REST, HTTP, Authentication, OAuth	
+2.	SQL vs NoSQL, Indexing, ACID, Isolation, Normalization	
+3.	Rate Limiting, Idempotency, JWT, OAuth	
+4.  Caching, Redis concepts, CDN, Cache consistency	
+5.	Pagination, Sharding, Replication, Locking	
+6.	Load Balancing, Scaling, Microservices, Communication	
+7.	Retries, Timeouts, Circuit Breakers, Race Conditions, Saga	
+8.	Logs, Metrics, Tracing, Deployment, Graceful Degradation
+
+2. What I would add
+These are the missing topics I'd recommend adding to your notes.
+Area	Additional topics
+HTTP	DNS, TCP/IP, HTTPS, CORS
+API	Middleware, API Versioning, Request Validation, WebSockets
+Security	RBAC, Password Hashing, CSRF, XSS, OWASP
+Database	Joins, CTEs, Window Functions, Query Optimization, MVCC
+Caching	Cache Stampede, Cache-Aside, Write-Through
+Distributed Systems	CAP Theorem, Consistency Models, Distributed Locking
+Architecture	SOLID, Clean Architecture, Design Patterns
+Deployment	Docker, CI/CD, Linux, Cloud Fundamentals
+Testing	Unit Testing, Integration Testing, Load Testing
+System Design	HLD, LLD, Capacity Estimation, QPS, Latency
