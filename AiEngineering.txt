@@ -1,7 +1,26 @@
-## 8 Vedios and 8 topics
+##### AI Engineering Roadmap – 12 Weeks #####
 
-1.python   => https://youtu.be/ygXn5nV5qFc?si=KS-c3a38gVJPyA8r
-2.fatsapi  => https://youtu.be/Lu8lXXlstvM?si=H_OEogD4l52HqXXM
-3.Rag      => https://youtu.be/o126p1QN_RI?si=oNpO73KE7t0b-b4w
-4.Langraph => https://youtu.be/jGg_1h0qzaM?si=jokOKmtXGko2nex_
-5.AiAgents => 
+## Phase 1: Python & Backend Foundations
+
+ # Week 1 (Days 1–5): Python Foundations        => Python Syntax, (OOP), Modules
+ # Week 2 (Days 6–10): Professional Python      => Testing, Git, Asynchronous Programming (Async)
+ # Week 3 (Days 11–15): REST APIs with FastAPI  => HTTP, Pydantic, CRUD APIs
+ # Week 4 (Days 16–20): Databases & Persistence => PostgreSQL, ORM, Redis
+ # Week 5 (Days 21–25): Security & Architecture => JWT Auth, RBAC (Role-Based Access Control), Clean Architecture
+
+# Week 6 (Days 26–30): Deploy & Capstone => Docker, CI/CD, Cloud Deployment
+
+***** Milestone =>=>=> Deploy a live API.
+
+
+## Phase 2: AI Engineering
+
+ # Week 7 (Days 31–35): AI Coding Tools           => Claude Code,GitHub Copilot, OpenAI Codex
+ # Week 8 (Days 36–40): LLM Engineering           => Models , Prompts ,Routing
+ # Week 9 (Days 41–45): RAG Engineering           => Retrieval, Citations ,RAGAS (RAG Evaluation)
+ # Week 10 (Days 46–50): AI Agents                => Tools,MCP (Model Context Protocol),LangGraph
+ # Week 11 (Days 51–55): Fine-Tuning & Deployment => LoRA,Docker,CI/CD
+ # Week 12 (Days 56–60): Design & Capstone        => System Design,Interviews
+
+**Final Milestone =>=>=> Build and deploy a live AI product.
+
